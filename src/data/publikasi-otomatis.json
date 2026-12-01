@@ -1,10 +1,10 @@
 {
 	"_catatan": "Berkas ini dibangkitkan otomatis oleh scripts/perbarui-publikasi.mjs. Jangan disunting tangan — pakai src/data/publikasi-manual.ts untuk koreksi.",
-	"diperbarui": "2026-11-17T03:58:13.705Z",
+	"diperbarui": "2026-12-01T09:57:48.769Z",
 	"orcid": "0000-0002-8888-5565",
 	"sumber": "OpenAlex (api.openalex.org), diperiksa silang dengan ORCID",
 	"ringkasan": {
-		"jumlahKarya": 20,
+		"jumlahKarya": 22,
 		"totalSitasi": 50,
 		"tahunTerawal": "2022",
 		"hanyaAdaDiOrcid": []
@@ -154,6 +154,24 @@
 			]
 		},
 		{
+			"doi": "10.47194/ijgor.v7i4.500",
+			"judul": "Decision-Focused Learning for Inter-Regional Rice Distribution in Indonesia: A Transportation Problem with Recourse",
+			"jurnal": "International Journal of Global Operations Research",
+			"detail": "Vol. 7, No. 4, hlm. 348–364",
+			"tahun": "2026",
+			"penulis": [
+				"Tubagus Robbi Megantara",
+				"Rizki Apriva Hidayana"
+			],
+			"sitasi": 0,
+			"aksesTerbuka": true,
+			"jenis": "article",
+			"tema": "lainnya",
+			"label": [
+				"Akses Terbuka"
+			]
+		},
+		{
 			"doi": "10.3390/math13030371",
 			"judul": "Mathematical Modeling of Ride-Hailing Matching Considering Uncertain User and Driver Preferences: Interval-Valued Fuzzy Approach",
 			"jurnal": "Mathematics",
@@ -260,6 +278,25 @@
 			"aksesTerbuka": true,
 			"jenis": "article",
 			"tema": "pendidikan",
+			"label": [
+				"Akses Terbuka"
+			]
+		},
+		{
+			"doi": "10.47194/ijgor.v6i3.395",
+			"judul": "Forecasting Rice Sales Using Weighted Moving Average Method: Case Study at KAKANG MART GROSIR Bandung",
+			"jurnal": "International Journal of Global Operations Research",
+			"detail": "Vol. 6, No. 3, hlm. 212–219",
+			"tahun": "2025",
+			"penulis": [
+				"Nenden Siti Nurkholipah",
+				"Tubagus Robbi Megantara",
+				"Rizki Apriva Hidayana"
+			],
+			"sitasi": 0,
+			"aksesTerbuka": true,
+			"jenis": "article",
+			"tema": "ml",
 			"label": [
 				"Akses Terbuka"
 			]
