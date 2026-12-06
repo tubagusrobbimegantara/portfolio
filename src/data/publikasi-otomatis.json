@@ -1,6 +1,6 @@
 {
 	"_catatan": "Berkas ini dibangkitkan otomatis oleh scripts/perbarui-publikasi.mjs. Jangan disunting tangan — pakai src/data/publikasi-manual.ts untuk koreksi.",
-	"diperbarui": "2026-12-01T09:57:48.769Z",
+	"diperbarui": "2026-12-06T02:25:19.058Z",
 	"orcid": "0000-0002-8888-5565",
 	"sumber": "OpenAlex (api.openalex.org), diperiksa silang dengan ORCID",
 	"ringkasan": {
@@ -87,8 +87,8 @@
 			"tahun": "2026",
 			"penulis": [
 				"Sudradjat Supian",
-				"Sukono",
-				"Riaman",
+				"Sukono Sukono",
+				"Riaman Riaman",
 				"Hafizan Juahir",
 				"Tubagus Robbi Megantara",
 				"Indra",
