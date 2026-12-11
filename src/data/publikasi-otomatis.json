@@ -1,6 +1,6 @@
 {
 	"_catatan": "Berkas ini dibangkitkan otomatis oleh scripts/perbarui-publikasi.mjs. Jangan disunting tangan — pakai src/data/publikasi-manual.ts untuk koreksi.",
-	"diperbarui": "2026-12-10T09:46:01.025Z",
+	"diperbarui": "2026-12-11T10:56:06.298Z",
 	"orcid": "0000-0002-8888-5565",
 	"sumber": "OpenAlex (api.openalex.org), diperiksa silang dengan ORCID",
 	"ringkasan": {
@@ -183,7 +183,7 @@
 				"Sisilia Sylviani",
 				"Tubagus Robbi Megantara",
 				"Abdul Talib Bon",
-				"Vasile Preda"
+				"Vasile C. Preda"
 			],
 			"sitasi": 4,
 			"aksesTerbuka": true,
